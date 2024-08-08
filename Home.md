@@ -1,4 +1,4 @@
-# Welcome to the Causality-Medical-Image-Domain-Generalization wiki.
+# Welcome to the Causality-Medical-Image-Domain-Generalization wiki (sim1-99's version)
 
 This wiki gives some hints to better understand and use the [sim1-99](https://github.com/sim1-99)'s forked version.
 
